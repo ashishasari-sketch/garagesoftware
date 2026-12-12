@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+  <title>Garage Software</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand" id="brand">Garage</div>
+    <nav>
+      <a href="#/home" data-nav="home"><span class="ico">⌂</span>Home <kbd>F3</kbd></a>
+      <a href="#/job/new" data-nav="jobnew"><span class="ico">＋</span>New job card <kbd>F2</kbd></a>
+      <a href="#/jobs" data-nav="jobs"><span class="ico">▤</span>Job cards</a>
+      <a href="#/bills" data-nav="bills"><span class="ico">₹</span>Bills</a>
+      <a href="#/due" data-nav="due"><span class="ico">!</span>Payments due</a>
+      <a href="#/customers" data-nav="customers"><span class="ico">☺</span>Customers</a>
+      <a href="#/settings" data-nav="settings"><span class="ico">⚙</span>Settings &amp; backup</a>
+    </nav>
+    <div class="sidebar-foot" id="backupStatus"></div>
+  </aside>
+  <main id="view"></main>
+  <div id="toast" class="toast"></div>
+  <div id="modal" class="modal hidden"><div class="modal-box" id="modalBox"></div></div>
+  <script src="../shared/core.js"></script>
+  <script src="docs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

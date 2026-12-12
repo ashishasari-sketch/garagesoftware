@@ -1,0 +1,44 @@
+/* Printable documents (also shown on screen inside the bill view) */
+.doc { position: relative; background: #fff; color: #111; font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; line-height: 1.4; box-sizing: border-box; }
+.doc.a4 { width: 210mm; min-height: 287mm; padding: 12mm 12mm 10mm; }
+.doc.a5 { width: 148mm; min-height: 200mm; padding: 9mm; }
+.doc .muted { color: #555; }
+.doc .small { font-size: 10px; }
+.doc .r { text-align: right; }
+.doc .c { text-align: center; }
+.doc-head { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #1f3a5f; padding-bottom: 6px; margin-bottom: 8px; gap: 12px; }
+.doc-garage { font-size: 18px; font-weight: 700; color: #1f3a5f; }
+.doc.a5 .doc-garage { font-size: 15px; }
+.doc-addr { font-size: 10px; color: #333; }
+.doc-title { text-align: right; }
+.doc-title-main { font-size: 15px; font-weight: 700; letter-spacing: .5px; color: #1f3a5f; }
+.doc-title-sub { font-size: 10.5px; margin-top: 2px; }
+.doc-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+.doc-parties > div { border: 1px solid #ccd3dc; border-radius: 3px; padding: 6px 8px; }
+.doc .label { font-size: 9px; text-transform: uppercase; letter-spacing: .6px; color: #5a6473; margin: 6px 0 2px; }
+.doc-parties .label { margin-top: 0; }
+.doc-table { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+.doc-table th, .doc-table td { border: 1px solid #ccd3dc; padding: 3px 5px; vertical-align: top; }
+.doc-table th { background: #eef2f7; font-weight: 600; font-size: 10px; }
+.doc-table.items td { font-size: 10.5px; }
+.doc-table.kv th { width: 18%; text-align: left; }
+.doc-bottom { display: grid; grid-template-columns: 1fr 62mm; gap: 12px; align-items: start; }
+.tax-sum { width: auto; min-width: 60%; }
+.totals { width: 100%; border-collapse: collapse; }
+.totals td { padding: 3px 6px; border-bottom: 1px solid #e3e8ee; }
+.totals .grand td { font-size: 14px; font-weight: 700; border-top: 2px solid #1f3a5f; border-bottom: 2px solid #1f3a5f; }
+.totals .due td { font-weight: 700; color: #b23b3b; }
+.words { margin: 6px 0; }
+.doc-foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 18px; gap: 16px; }
+.sign { text-align: center; font-size: 10px; min-width: 50mm; }
+.stamp { position: absolute; top: 90mm; left: 0; right: 0; text-align: center; font-size: 64px; font-weight: 800; color: rgba(178, 59, 59, .18); transform: rotate(-18deg); pointer-events: none; }
+.cancel-note { color: #b23b3b; margin-top: 6px; }
+.plate-big { font-size: 16px; font-weight: 800; letter-spacing: 1px; }
+.complaints { margin: 2px 0 6px 18px; padding: 0; }
+.complaints li { border-bottom: 1px dotted #aab; padding: 3px 0; }
+.complaints li.blank { list-style: none; margin-left: -18px; }
+.terms { margin-top: 10px; }
+.sign-row { display: flex; justify-content: space-between; margin-top: 28mm; font-size: 10px; }
+.sign-row > div { border-top: 1px solid #333; padding-top: 3px; min-width: 45mm; text-align: center; }
+@page { margin: 0; }
+@media print { body { margin: 0; } .doc { box-shadow: none !important; } }

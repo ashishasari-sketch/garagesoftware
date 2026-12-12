@@ -1,0 +1,22 @@
+{
+  "name": "garage-software",
+  "version": "0.1.0",
+  "description": "Offline-first garage management software for a car workshop: customers, vehicles, job cards, GST bills, payments and backups.",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "package:win": "electron-packager . \"Garage Software\" --platform=win32 --arch=x64 --out=dist --overwrite --ignore=^/dist --ignore=^/tests --ignore=^/screenshots --prune=true"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "electron": "^33.4.11"
+  },
+  "productName": "Garage Software",
+  "private": true
+}
